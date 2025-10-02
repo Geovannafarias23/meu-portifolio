@@ -1,0 +1,148 @@
+body {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+p {
+    text-align: center;
+}
+.stacks {
+    list-style: none;
+}
+
+.stacks li {
+   display: inline;
+}
+img {
+    border-radius: 50%;
+    width: 64px;
+}
+#info ul {
+    list-style: none;
+    padding: 0;
+    display: flex;             /* coloca os itens lado a lado */
+    justify-content: center;   /* centraliza na tela */
+    gap: 10px;                 /* espaço entre os botões */
+  }
+  
+  .btn {
+    display: inline-block;
+    padding: 8px 15px;                /* menor */
+    background-color: #89CFF0;        /* azul bebê */
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 6px;
+    font-size: 14px;
+    transition: background 0.3s;
+  }
+  
+  .btn:hover {
+    background-color: #6bbbe0; /* azul bebê mais escuro no hover */
+  }
+  header {
+    text-align: center;
+    margin-top: 20px;
+  }
+  
+  .profile-pic {
+    width: 120px;          /* tamanho da foto */
+    height: 120px;
+    border-radius: 50%;    /* deixa redonda */
+    object-fit: cover;     /* ajusta o corte */
+    margin-bottom: 10px;   /* espaço entre a foto e o nome */
+  }
+  .stacks {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    margin-top: 20px;
+  }
+  
+  .stacks li {
+    padding: 6px 14px;
+    border-radius: 20px;
+    font-weight: bold;
+    font-size: 14px;
+    background-color: white;      /* fundo branco */
+    border: 2px solid #89CFF0;    /* borda azul bebê */
+    color: #0077cc;               /* texto azul */
+  }
+ 
+/* Estilo padrão (desktop) */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+  }
+  
+  /* Ajusta seções principais */
+  header, main, footer {
+    text-align: center;
+    padding: 20px;
+  }
+  
+  /* Stacks (as tecnologias) */
+  .stacks {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    flex-wrap: wrap; /* permite quebrar em mais linhas se faltar espaço */
+  }
+  
+  /* Botões */
+  #info ul {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    flex-wrap: wrap; /* quebra linha no celular */
+    padding: 0;
+    list-style: none;
+  }
+  
+  .btn {
+    padding: 8px 15px;
+    background-color: #89CFF0;
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: bold;
+    transition: 0.3s;
+    font-size: 14px;
+  }
+  
+  .btn:hover {
+    background-color: #6bbbe0;
+  }
+  
+  /* ------------------------
+     RESPONSIVIDADE (CELULAR)
+  -------------------------*/
+  @media (max-width: 768px) {
+    header img {
+      width: 90px;   /* foto menor no celular */
+      height: 90px;
+    }
+  
+    h1 {
+      font-size: 20px;
+    }
+  
+    h2, p {
+      font-size: 14px;
+    }
+  
+    .btn {
+      font-size: 12px;
+      padding: 6px 12px;
+    }
+  
+    .stacks li {
+      font-size: 12px;
+      padding: 5px 10px;
+    }
+  }
+  
